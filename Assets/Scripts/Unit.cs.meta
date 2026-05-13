@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d9846c81098d793409e1f4c0257486f5
+timeCreated: 1490046093
+licenseType: Free
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences:
+  - laserPrefab: {fileID: 114341870154495888, guid: fdcdc8e8a6fcf8242bb1851c355bbf37,
+      type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
